@@ -1,6 +1,6 @@
 {
-  "version": "6.9.0",
-  "notes": "PixelFlow Alpha 0.2: Crop AECrop, Rounded Crop nativo, trilhas automaticas.",
+  "version": "6.9.1",
+  "notes": "PixelFlow Alpha 0.3: grid aplica apos empilhar (reencontra os clipes).",
   "download": "",
   "page": ""
 }
