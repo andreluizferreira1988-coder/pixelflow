@@ -1,6 +1,7 @@
 {
-  "version": "6.9.2",
-  "notes": "PixelFlow Alpha 0.4: autodiagnostico, verificacao pos-aplicacao, relatorio em 1 toque.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.4_instalador.zxp",
+  "name": "Alpha 0.7",
+  "version": "6.9.5",
+  "notes": "PixelFlow Alpha 0.7: recompilado do zero, atualizacao automatica funcional.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.7_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow"
 }
