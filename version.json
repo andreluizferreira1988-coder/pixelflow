@@ -1,6 +1,6 @@
 {
-  "version": "6.9.1",
-  "notes": "PixelFlow Alpha 0.3: grid aplica apos empilhar (reencontra os clipes).",
+  "version": "6.9.2",
+  "notes": "PixelFlow Alpha 0.4: autodiagnostico, verificacao pos-aplicacao, relatorio em 1 toque.",
   "download": "",
   "page": ""
 }
