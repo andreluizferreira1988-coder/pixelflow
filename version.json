@@ -1,7 +1,7 @@
 {
-  "name": "Alpha 0.33",
-  "version": "0.33.0",
-  "notes": "PixelFlow Alpha 0.33: safe zones, Load from Clip, segunda borda, pausa, rebuild, seguir rosto.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.33_instalador.zxp",
+  "name": "Alpha 0.35",
+  "version": "0.35.0",
+  "notes": "PixelFlow Alpha 0.35: correcoes teste After/Premiere, circulo, preview, audio Grid.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.35_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow"
 }
