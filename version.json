@@ -1,7 +1,7 @@
 {
-  "name": "Alpha 0.20",
-  "version": "0.20.0",
-  "notes": "PixelFlow Alpha 0.20: Premiere + After, UI/UX remodelados, preview por quadro, aplicar so no botao.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.20_instalador.zxp",
+  "name": "Alpha 0.21",
+  "version": "0.21.0",
+  "notes": "PixelFlow Alpha 0.21: auditoria com fontes Adobe/GitHub/aescripts, 10 erros corrigidos, Premiere + After.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.21_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow"
 }
