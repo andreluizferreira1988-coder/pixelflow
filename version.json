@@ -1,7 +1,7 @@
 {
-  "name": "Alpha 0.21",
-  "version": "0.21.0",
-  "notes": "PixelFlow Alpha 0.21: auditoria com fontes Adobe/GitHub/aescripts, 10 erros corrigidos, Premiere + After.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.21_instalador.zxp",
+  "name": "Alpha 0.23",
+  "version": "0.23.0",
+  "notes": "PixelFlow Alpha 0.23: Dynamic Link aperfeicoado PiP/B-Roll/Dividida suave, barra lateral, Grid audio alinhado.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.23_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow"
 }
