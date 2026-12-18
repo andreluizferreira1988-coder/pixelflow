@@ -1,7 +1,7 @@
 {
-  "name": "Alpha 0.9",
-  "version": "0.9.0",
-  "notes": "PixelFlow Alpha 0.9: PiP sem residuo, B-Roll no topo, preview automatico, Grid igual Dividida.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.9_instalador.zxp",
+  "name": "Alpha 0.10",
+  "version": "0.10.0",
+  "notes": "PixelFlow Alpha 0.10: revisao completa, UI/UX tela menor, preview novo, arrastar certo.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.10_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow"
 }
