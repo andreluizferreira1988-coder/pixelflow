@@ -1,7 +1,7 @@
 {
-  "name": "Alpha 0.27",
-  "version": "0.27.0",
-  "notes": "PixelFlow Alpha 0.27: simplificacao, PiP normal x motion com icones, barra fina, aba Correcoes, Dynamic Link.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.27_instalador.zxp",
+  "name": "Alpha 0.28",
+  "version": "0.28.0",
+  "notes": "PixelFlow Alpha 0.28: atualizacao automatica revisada, simplificacao, Dynamic Link, aba Correcoes.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.28_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow"
 }
