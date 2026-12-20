@@ -1,7 +1,8 @@
 {
   "name": "BETATESTER",
-  "version": "0.63.0",
-  "notes": "PixelFlow BETATESTER 0.63: sem passos 1-2-3/aviso de demora, licenca 3 meses sem zerar.",
+  "version": "0.68.0",
+  "notes": "PixelFlow BETATESTER 0.68: redesign visual minimalista, previa heroi; licenca 90 dias sem zerar, hash no atualizador.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_BETATESTER_instalador.zxp",
-  "page": "https://github.com/andreluizferreira1988-coder/pixelflow"
+  "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
+  "sha256": "e9f58ca2df242946902cc0fe1e59818c56d5de42bdd66000c026d3012cc2a56e"
 }
