@@ -1,7 +1,7 @@
 {
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.62_instalador.zxp",
-  "name": "Test Alpha 0.62",
-  "notes": "PixelFlow Test Alpha 0.62: aba Contador sem Ajustes finos (essenciais na cara) no laboratorio.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.63_instalador.zxp",
+  "name": "Test Alpha 0.63",
+  "notes": "PixelFlow Test Alpha 0.63: Contador no laboratorio + sem passos 1-2-3/aviso de demora.",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "version": "0.62.0"
+  "version": "0.63.0"
 }

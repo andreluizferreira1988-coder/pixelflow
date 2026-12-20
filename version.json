@@ -1,7 +1,7 @@
 {
-  "name": "Alpha 0.60",
-  "version": "0.60.0",
-  "notes": "PixelFlow Alpha 0.60: PT/EN perfeito: matchName/indice, tabela QE EN+PT.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.60_instalador.zxp",
+  "name": "Alpha 0.63",
+  "version": "0.63.0",
+  "notes": "PixelFlow Alpha 0.63: sem bloco de passos 1-2-3 e sem aviso de demora; status essencial fica.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.63_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow"
 }
