@@ -1,1 +1,7 @@
-{"download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.57_instalador.zxp", "name": "Test Alpha 0.57", "notes": "PixelFlow Test (laboratorio): revisao completa, falhas corrigidas, preview fiel; sem licenca.", "page": "https://github.com/andreluizferreira1988-coder/pixelflow", "version": "0.57.0"}
+{
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.59_instalador.zxp",
+  "name": "Test Alpha 0.59",
+  "notes": "PixelFlow Test Alpha 0.59: aba PiP removida.",
+  "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
+  "version": "0.59.0"
+}
