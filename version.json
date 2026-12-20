@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.69",
-  "version": "0.69.0",
-  "notes": "PixelFlow Alpha 0.69: varredura completa de correcoes - rotacao no After (ADBE Rotate Z), Logo Animation sem camada orfa, parcial honesto, instalador/desinstalador reforcados. Visual aprovado intacto.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.69_instalador.zxp",
+  "name": "Alpha 0.70",
+  "version": "0.70.0",
+  "notes": "PixelFlow Alpha 0.70: onboarding completo na primeira execucao - tour guiado com exemplo na previa, pulavel, nao repete, ver tour de novo na ajuda. Visual aprovado intacto.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.70_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "663f70edc20fead340ba5fec14adce577e03fe2b33abb5165f19c36b4362bdac"
+  "sha256": "7a88def7bc2b7ad29dfd8ab783a1c0b4425c41842212fe68d3a2857fc89f34a7"
 }

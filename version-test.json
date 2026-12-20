@@ -1,8 +1,8 @@
 {
-  "name": "Test Alpha 0.69",
-  "version": "0.69.0",
-  "notes": "PixelFlow Test Alpha 0.69: Contador so no laboratorio; armazenamento do TESTE isolado do oficial; varredura completa de correcoes.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.69_instalador.zxp",
+  "name": "Test Alpha 0.70",
+  "version": "0.70.0",
+  "notes": "PixelFlow Test Alpha 0.70: onboarding completo na primeira execucao; Contador so no laboratorio, armazenamento do TESTE isolado.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.70_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "8771273b50793c1a376f9b32cd2c55e0bc2d12858de626719705383622198ef9"
+  "sha256": "2e31fb48b08d32d99b819b84db86730ca89ad312a57b996859ab4244e46bfe3b"
 }
