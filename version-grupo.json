@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.68",
-  "version": "0.68.0",
-  "notes": "PixelFlow Alpha 0.68 grupo: redesign visual minimalista, previa heroi; licenca 90 dias preservada, hash no atualizador.",
+  "name": "Alpha 0.69",
+  "version": "0.69.0",
+  "notes": "PixelFlow Alpha 0.69 grupo: varredura completa de correcoes; licenca 90 dias preservada, hash no atualizador.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_GRUPO_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "877855cc9eb83a2f4f1f6e348546b30961e465ebadb60cf1f5f1d915f9bbcaea"
+  "sha256": "33058ff2293968b27521b68a1d8bc72792cf717f04c0983a12fbd2e1eb18c569"
 }

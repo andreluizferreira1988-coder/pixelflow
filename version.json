@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.68",
-  "version": "0.68.0",
-  "notes": "PixelFlow Alpha 0.68: redesign visual minimalista, previa heroi, em todas as variantes. Nada publicado sem aprovacao.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.68_instalador.zxp",
+  "name": "Alpha 0.69",
+  "version": "0.69.0",
+  "notes": "PixelFlow Alpha 0.69: varredura completa de correcoes - rotacao no After (ADBE Rotate Z), Logo Animation sem camada orfa, parcial honesto, instalador/desinstalador reforcados. Visual aprovado intacto.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.69_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "127d90126eef47d70b2fce0f31403312dabbbff14d8f1eebe30acbe88a973ef4"
+  "sha256": "663f70edc20fead340ba5fec14adce577e03fe2b33abb5165f19c36b4362bdac"
 }
