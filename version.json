@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.72",
-  "version": "0.72.0",
-  "notes": "PixelFlow Alpha 0.72: mega revisao - atualizacao a prova de falha (estados, SHA fail-closed, backup fora de extensions, rollback, sucesso so com versao conferida no disco, aviso persistente de reiniciar).",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.72_instalador.zxp",
+  "name": "Alpha 0.78",
+  "version": "0.78.0",
+  "notes": "PixelFlow Alpha 0.78: Grid/Dividida aplicam empilhando os dois clipes, Pixel Revelation de volta no Premiere e After, erro visivel, atualizacao sem converter variante.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.78_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "c392e799b4100d48a923a91fb21ce5067b29001ce8376e0359293ad73e904861"
+  "sha256": "910473f10d4d3a721548ef67d7d2c502e0e95eee3330fc4f0927f5ff398be04a"
 }
