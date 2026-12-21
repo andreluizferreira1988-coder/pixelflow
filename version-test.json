@@ -1,8 +1,8 @@
 {
-  "name": "Test Alpha 0.70",
-  "version": "0.70.0",
-  "notes": "PixelFlow Test Alpha 0.70: onboarding completo na primeira execucao; Contador so no laboratorio, armazenamento do TESTE isolado.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.70_instalador.zxp",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.71_instalador.zxp",
+  "name": "Test Alpha 0.71",
+  "notes": "PixelFlow Test Alpha 0.71: tema grafite + verde-limao; Contador so no laboratorio; .zxp assinado principal, hash no atualizador.",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "2e31fb48b08d32d99b819b84db86730ca89ad312a57b996859ab4244e46bfe3b"
+  "version": "0.71.0",
+  "sha256": "19cb5b3aaf38954485c3cd08cf5626c52ad8969c020796b882da3879b72fc05a"
 }

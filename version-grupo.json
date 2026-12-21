@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.70",
-  "version": "0.70.0",
-  "notes": "PixelFlow Alpha 0.70 grupo: onboarding completo na primeira execucao; licenca 90 dias preservada, hash no atualizador.",
+  "name": "Alpha 0.71",
+  "version": "0.71.0",
+  "notes": "PixelFlow Alpha 0.71 grupo: tema grafite + verde-limao; licenca 90 dias preservada, hash no atualizador.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_GRUPO_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "89a92301cd6d50e07adb87df35273214ae035d30a44a0bef28fafbdf00e0d7f2"
+  "sha256": "01ce125b1c34ea2fd26ff32c1921727928353384b7a2de9e8d49befb0ec6e839"
 }

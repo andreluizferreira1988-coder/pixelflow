@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.70",
-  "version": "0.70.0",
-  "notes": "PixelFlow Alpha 0.70: onboarding completo na primeira execucao - tour guiado com exemplo na previa, pulavel, nao repete, ver tour de novo na ajuda. Visual aprovado intacto.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.70_instalador.zxp",
+  "name": "Alpha 0.71",
+  "version": "0.71.0",
+  "notes": "PixelFlow Alpha 0.71: tema grafite + verde-limao em todas as variantes (so visual; funcoes/fluxo/onboarding intactos). Nada publicado sem aprovacao.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.71_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "7a88def7bc2b7ad29dfd8ab783a1c0b4425c41842212fe68d3a2857fc89f34a7"
+  "sha256": "ce3c2b6f696c4284ea658c2078f4947cfdf60e00d142bc8bdfca6a7adef43195"
 }
