@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.71",
-  "version": "0.71.0",
-  "notes": "PixelFlow Alpha 0.71: tema grafite + verde-limao em todas as variantes (so visual; funcoes/fluxo/onboarding intactos). Nada publicado sem aprovacao.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.71_instalador.zxp",
+  "name": "Alpha 0.72",
+  "version": "0.72.0",
+  "notes": "PixelFlow Alpha 0.72: mega revisao - atualizacao a prova de falha (estados, SHA fail-closed, backup fora de extensions, rollback, sucesso so com versao conferida no disco, aviso persistente de reiniciar).",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.72_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "ce3c2b6f696c4284ea658c2078f4947cfdf60e00d142bc8bdfca6a7adef43195"
+  "sha256": "c392e799b4100d48a923a91fb21ce5067b29001ce8376e0359293ad73e904861"
 }
