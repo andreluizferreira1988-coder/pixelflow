@@ -1,8 +1,8 @@
 {
-  "name": "BETATESTER",
-  "version": "0.78.0",
-  "notes": "PixelFlow Alpha 0.78: Grid/Dividida aplicam empilhando os dois clipes, Pixel Revelation de volta no Premiere e After, erro visivel, atualizacao sem converter variante.",
+  "name": "Alpha 0.80",
+  "version": "0.80.0",
+  "notes": "PixelFlow Alpha 0.80: correcoes do Claudio incorporadas - empilhar clipes com audio no Premiere; cursor barra/sublinhado em Textos; distribuicao aleatoria da Pixel Revelation; condicoes que o motor Adobe lia errado; valor 0 respeitado em intervalo da Cascata, suavizacao via After, borda da Revelation e angulo de luz do Glass.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_BETATESTER_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "2f6f9ba728cc41de092dd488d4ef2a04d32cf0700c6dd3f3eb034adccd39e526"
+  "sha256": "b88b909a97dda921e03094a17b85df4a4e146cb5bb5c9936d4834f110dcd6845"
 }
