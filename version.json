@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.80",
-  "version": "0.80.0",
-  "notes": "PixelFlow Alpha 0.80: correcoes do Claudio incorporadas - empilhar clipes com audio no Premiere; cursor barra/sublinhado em Textos; distribuicao aleatoria da Pixel Revelation; condicoes que o motor Adobe lia errado; valor 0 respeitado em intervalo da Cascata, suavizacao via After, borda da Revelation e angulo de luz do Glass.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.80_instalador.zxp",
+  "name": "Alpha 0.81",
+  "version": "0.81.0",
+  "notes": "PixelFlow Alpha 0.81: correcoes do Gemini incorporadas - cores RGBA no After (Revelation/Logo/Glass), Fill na propriedade certa, licenca UTF-8 sem quebrar acento, atualizador mais seguro contra pacote adulterado, sem projeto aberto nao quebra, Cascata pela duracao na timeline, JSON estrito e importacao de midia na raiz do projeto.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.81_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "0ff4a2d0fca38b0e9b3e4b99d6dffd72298ed398b589bc2527cb680bac843aef"
+  "sha256": "3d4b107293628e822f92ad2726ee72e5ab404c6ab365672d482ed75c458ef5ab"
 }

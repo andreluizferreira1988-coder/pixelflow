@@ -1,8 +1,8 @@
 {
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.80_instalador.zxp",
-  "name": "Test Alpha 0.80",
-  "notes": "PixelFlow Test Alpha 0.80: correcoes do Claudio incorporadas (empilhar com audio, Textos cursor, Revelation aleatoria, valor 0 respeitado); Contador so no laboratorio.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Test_Alpha_0.81_instalador.zxp",
+  "name": "Test Alpha 0.81",
+  "notes": "PixelFlow Test Alpha 0.81: correcoes do Gemini incorporadas (cores RGBA After, Fill certo, UTF-8, atualizador seguro, sem projeto nao quebra); Contador so no laboratorio.",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "version": "0.80.0",
-  "sha256": "d8ebe1a1073f6d995938621e2488efb51f7170e642442fdb733e401d1514e5bb"
+  "version": "0.81.0",
+  "sha256": "1a961f1783b1e2e824970c110e6824974ec8dfbeedc080139c9bab9395224619"
 }
