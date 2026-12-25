@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.81",
-  "version": "0.81.0",
-  "notes": "PixelFlow Alpha 0.81: correcoes do Gemini incorporadas - cores RGBA no After (Revelation/Logo/Glass), Fill na propriedade certa, licenca UTF-8 sem quebrar acento, atualizador mais seguro contra pacote adulterado, sem projeto aberto nao quebra, Cascata pela duracao na timeline, JSON estrito e importacao de midia na raiz do projeto.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.81_instalador.zxp",
+  "name": "Alpha 0.84",
+  "version": "0.84.0",
+  "notes": "PixelFlow Alpha 0.84: atualizador confere hosts Premiere+After, manifesto, icone e motor; rollback conferido; ZIP com CRC/declarado; remover nao apaga nome parecido do usuario. Prova so no Premiere/After do Andre, PT e EN.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.84_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "3d4b107293628e822f92ad2726ee72e5ab404c6ab365672d482ed75c458ef5ab"
+  "sha256": "e89a3503d548a66053e944fc24b7c14ccefe009e979281a6ee7a7e8528047e46"
 }
