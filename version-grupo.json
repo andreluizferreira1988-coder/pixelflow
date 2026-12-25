@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.84",
-  "version": "0.84.0",
-  "notes": "PixelFlow Alpha 0.84: atualizador confere hosts Premiere+After, manifesto, icone e motor; rollback conferido; ZIP com CRC/declarado; remover nao apaga nome parecido do usuario. Prova so no Premiere/After do Andre, PT e EN.",
+  "name": "Alpha 0.87",
+  "version": "0.87.0",
+  "notes": "PixelFlow Alpha 0.87: 15 correcoes do Claudio incorporadas com triagem - ancora/centro 0..1 no Premiere (Grid/Dividida/PiP/Auto-Fit), Reset/Restaurar recuperam ancora em pixels, snapshot completo (ancora, uniforme, largura, rotacao, opacidade, cor da sombra) neutralizando o que o plugin adicionou, Restaurar em duas fases com aviso nomeado, audio troca de trilha ao empilhar (parametro certo, trilha estereo primeiro, duracao conferida), clip.move com objeto Time, foto/print sem sobrescrever, duplicar sequencia por ID com selecao remarcada, cascata pela posicao de repouso, Revelation remover honesto, previa no Mac com guarda de caminho, trilhas desmutadas mesmo se a previa falhar, Dynamic Link detecta invertido (freeze recusado honesto) e Reparar nao vira ultima acao. Mantido tudo pos-0.80 (Organizer, diagnostico, biblioteca). Sem arquivo novo. Prova so no Premiere/After do Andre, PT e EN.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_GRUPO_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "3d683952ce4a5a47a65dfccc966689d28ad4a9abf59b2eb0ab295a7a8e8f1b3e"
+  "sha256": "e04a655a502b02f9beef2589745ec79af84972ad371871fcfc1f4d1c5edf2004"
 }
