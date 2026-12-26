@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.87",
-  "version": "0.87.0",
-  "notes": "PixelFlow Alpha 0.87: 15 correcoes do Claudio incorporadas com triagem - ancora/centro 0..1 no Premiere (Grid/Dividida/PiP/Auto-Fit), Reset/Restaurar recuperam ancora em pixels, snapshot completo (ancora, uniforme, largura, rotacao, opacidade, cor da sombra) neutralizando o que o plugin adicionou, Restaurar em duas fases com aviso nomeado, audio troca de trilha ao empilhar (parametro certo, trilha estereo primeiro, duracao conferida), clip.move com objeto Time, foto/print sem sobrescrever, duplicar sequencia por ID com selecao remarcada, cascata pela posicao de repouso, Revelation remover honesto, previa no Mac com guarda de caminho, trilhas desmutadas mesmo se a previa falhar, Dynamic Link detecta invertido (freeze recusado honesto) e Reparar nao vira ultima acao. Mantido tudo pos-0.80 (Organizer, diagnostico, biblioteca). Sem arquivo novo. Prova so no Premiere/After do Andre, PT e EN.",
+  "name": "Alpha 0.88",
+  "version": "0.88.0",
+  "notes": "PixelFlow Alpha 0.88: correcoes dos testes fora do host (Jest) - After sem sucesso com slot vazio/metade preta, AutoFit/Reset com leitura de volta, parcial nao vira Pronto, slot NaN nao grava, geometria extrema e NaN/Infinity no Motion recusados, dominio tolerante a estado corrompido, diagnostico sem travar em texto gigante e atualizador recusando arquivo duplicado por caixa. Mantido tudo da 0.87 (ancora 0..1, Organizer, biblioteca). Sem arquivo novo. Prova so no Premiere/After do Andre, PT e EN.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_BETATESTER_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "85e0092404a53c134771fb5de6cfcb74c57d6c497363d60a1dd15d73701bff0b"
+  "sha256": "0430ac2c1502cc24661edd010be2b351a8d8e9144eca7fbb7edbf08569533295"
 }
