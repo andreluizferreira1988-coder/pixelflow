@@ -1,8 +1,8 @@
 {
-  "name": "Alpha 0.88",
-  "version": "0.88.0",
-  "notes": "PixelFlow Alpha 0.88: correcoes dos testes fora do host (Jest) - After sem sucesso com slot vazio/metade preta, AutoFit/Reset com leitura de volta, parcial nao vira Pronto, slot NaN nao grava, geometria extrema e NaN/Infinity no Motion recusados, dominio tolerante a estado corrompido, diagnostico sem travar em texto gigante e atualizador recusando arquivo duplicado por caixa. Mantido tudo da 0.87 (ancora 0..1, Organizer, biblioteca). Sem arquivo novo. Prova so no Premiere/After do Andre, PT e EN.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.88_instalador.zxp",
+  "name": "Alpha 0.89",
+  "version": "0.89.0",
+  "notes": "PixelFlow Alpha 0.89: auditoria skills uteis - download/redirect so de host oficial, escape SVG completo, job Dynamic Link sem U+2028 cru. Mantido tudo da 0.88 (ancora 0..1, Organizer, biblioteca). Sem arquivo novo. Prova so no Premiere/After do Andre, PT e EN.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.89_instalador.zxp",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "0fcd0daa79ca0e98e1f1796304f0b9e0a1de5f71ac49101c20b89374709e39ed"
+  "sha256": "b657bb8c469df7370f36f27f9f03d2b6920c8476180457c431381c988140afcd"
 }
