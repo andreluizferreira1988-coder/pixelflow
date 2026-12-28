@@ -1,8 +1,9 @@
 {
-  "name": "Alpha 0.89",
-  "version": "0.89.0",
-  "notes": "PixelFlow Alpha 0.89: auditoria skills uteis - download/redirect so de host oficial, escape SVG completo, job Dynamic Link sem U+2028 cru. Mantido tudo da 0.88 (ancora 0..1, Organizer, biblioteca). Sem arquivo novo. Prova so no Premiere/After do Andre, PT e EN.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.89_instalador.zxp",
+  "name": "Alpha 0.91",
+  "version": "0.91.0",
+  "notes": "PixelFlow Alpha 0.91: Organizar Projeto saiu da tela do Flow (mapa aprovado: organizar e da PixelEase; Flow fica motion/layout). Codigo dormente guardado ate a Ease provar. Mantem atualizacao direta zip de painel e correcoes 0.90. Prova so no Premiere/After do Andre, PT e EN.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.91_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "b657bb8c469df7370f36f27f9f03d2b6920c8476180457c431381c988140afcd"
+  "sha256": "4ee61b6f3e6ca882e733d3b60933e4b5ac0a62c02d72e61480d99165f30f2207",
+  "size": 375156
 }
