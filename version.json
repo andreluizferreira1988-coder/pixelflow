@@ -1,9 +1,9 @@
 {
-  "name": "Alpha 0.91",
-  "version": "0.91.0",
-  "notes": "PixelFlow Alpha 0.91: Organizar Projeto saiu da tela do Flow (mapa aprovado: organizar e da PixelEase; Flow fica motion/layout). Codigo dormente guardado ate a Ease provar. Mantem atualizacao direta zip de painel e correcoes 0.90. Prova so no Premiere/After do Andre, PT e EN.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.91_painel.zip",
+  "name": "Alpha 0.94",
+  "version": "0.94.0",
+  "notes": "PixelFlow Alpha 0.94: UI/UX reformulada, onboarding igual em 3 passos, Textos/Logo/Glass visiveis e aplicaveis no Premiere com efeitos nativos, expressoes no After, painel dinamico em qualquer tamanho. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.94_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "4ee61b6f3e6ca882e733d3b60933e4b5ac0a62c02d72e61480d99165f30f2207",
-  "size": 375156
+  "sha256": "a260489f4216090e4be63d42ff62613bb4d9fbd21816729ab6db49045651cf61",
+  "size": 388231
 }
