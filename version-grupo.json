@@ -1,9 +1,9 @@
 {
-  "name": "Alpha 0.115",
-  "version": "0.115.0",
-  "notes": "PixelFlow Alpha 0.115: leitura real da composicao/sequencia (dimensoes/proporcao/fps/duracao/in-out/selecao Premiere+After sem assumir 1920x1080/30fps), efeitos/espaco pelo quadro real, selecao so preview e cor original preservados. Prova no Premiere/After do Andre pendente.",
+  "name": "Alpha 0.116",
+  "version": "0.116.0",
+  "notes": "PixelFlow Alpha 0.116: atualizador contra limite do GitHub (429/403) — canal raw sem api.github.com, retry com backoff respeitando Retry-After, cache no-store/cache-bust, espelho jsDelivr e mensagem clara. Leitura real da composicao/sequencia da 0.115 preservada. Prova no Premiere/After do Andre pendente.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_GRUPO_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "eab7b8ff32b4ed1325fdc8d7818462240f9edfa1f29c4246a44f8d9a85f7068b",
-  "size": 1279473
+  "sha256": "47186f8842fccb35a956c0415f1b893e53414082a91c81deef51647520006fef",
+  "size": 1282439
 }
