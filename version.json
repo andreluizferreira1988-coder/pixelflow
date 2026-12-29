@@ -1,9 +1,9 @@
 {
-  "name": "Alpha 0.114",
-  "version": "0.114.0",
-  "notes": "PixelFlow Alpha 0.114: Entra+Sai proporcional (18% da duracao, 0.12-0.45s) + estado persistente/onboarding v5 + selecionar so preview (aplicar so no botao) + Transicoes centradas no corte sem erro Geometry + Grid movimento suave + tooltip Turbo clamp + cor original em todos os presets (MOGRT regenerados sem verde) + Glass selecao/readback. Local, nao publicado; prova no Premiere/After do Andre pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.114_painel.zip",
+  "name": "Alpha 0.115",
+  "version": "0.115.0",
+  "notes": "PixelFlow Alpha 0.115: leitura real da composicao/sequencia (dimensoes/proporcao/fps/duracao/in-out/selecao Premiere+After sem assumir 1920x1080/30fps), efeitos/espaco pelo quadro real, selecao so preview e cor original preservados. Prova no Premiere/After do Andre pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.115_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "7a83b233a8690df4d8877470e1cee307de60bf9415eaaffa5d73d4d184cf03b9",
-  "size": 1277294
+  "sha256": "84905a354dcadac5936c84e1148347043526738dd9cf6651216e6c588174d64f",
+  "size": 1279486
 }
