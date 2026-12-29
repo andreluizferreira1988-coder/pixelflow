@@ -1,9 +1,9 @@
 {
-  "name": "Alpha 0.99",
-  "version": "0.99.0",
-  "notes": "PixelFlow Alpha 0.99: Pixel Scan novo no Revelation (referencia EasyEdit, comportamento recriado com codigo proprio) - After automatiza a pilha em camadas (precomp texto, mascara retangulo EasyEase, faixa Turbulent/Mosaic com Alpha Matte, duplicata +3 frames Minimax/CC Glass/Displacement Map/Colorama, Glow em camadas; original escondido, Remover restaura) e Premiere insere MOGRT proprio equivalente editavel em faixa acima (CC Glass so no After, dito na tela). Mantem frente/glow de pico 0.98, digitar sem travar, Animacao de Texto 36 + Motions 36 + Glass/Logo. Local, nao publicado; prova so no Premiere/After do Andre, PT e EN.",
+  "name": "Alpha 0.113",
+  "version": "0.113.0",
+  "notes": "PixelFlow Alpha 0.113: revisao geral pos-skills (Turbo 16, Loop, Ancora, Grid ate 16/em movimento ate 8, Animacao 58, Motions 55, Transicoes 20, Ferramentas 14, Revelation 29, Glass blur 35, conversor) + logo nova vetor; versao alinhada painel/host/manifesto, parcial nomeado sem sucesso falso. Prova no Premiere/After do Andre pendente.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_BETATESTER_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "2bc4f4a9f7228b6886d827d9e7dc934a63931a3397c2beb48d974721d1e0665b",
-  "size": 976014
+  "sha256": "0f0964c7260468b5613d12bc2bffeac018eb19fc92eca9336bed2d903184452b",
+  "size": 1272275
 }
