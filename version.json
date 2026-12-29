@@ -1,9 +1,9 @@
 {
-  "name": "Alpha 0.94",
-  "version": "0.94.0",
-  "notes": "PixelFlow Alpha 0.94: UI/UX reformulada, onboarding igual em 3 passos, Textos/Logo/Glass visiveis e aplicaveis no Premiere com efeitos nativos, expressoes no After, painel dinamico em qualquer tamanho. Atualizacao direta por zip de painel. Prova no Premiere/After do Andre pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.94_painel.zip",
+  "name": "Alpha 0.99",
+  "version": "0.99.0",
+  "notes": "PixelFlow Alpha 0.99: Pixel Scan novo no Revelation (referencia EasyEdit, comportamento recriado com codigo proprio) - After automatiza a pilha em camadas (precomp texto, mascara retangulo EasyEase, faixa Turbulent/Mosaic com Alpha Matte, duplicata +3 frames Minimax/CC Glass/Displacement Map/Colorama, Glow em camadas; original escondido, Remover restaura) e Premiere insere MOGRT proprio equivalente editavel em faixa acima (CC Glass so no After, dito na tela). Mantem frente/glow de pico 0.98, digitar sem travar, Animacao de Texto 36 + Motions 36 + Glass/Logo. Local, nao publicado; prova so no Premiere/After do Andre, PT e EN.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.99_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "a260489f4216090e4be63d42ff62613bb4d9fbd21816729ab6db49045651cf61",
-  "size": 388231
+  "sha256": "a6fe51c2928fc32774d4ecae42ddd1a32ffc79714e9d2467cd21b4c68874d082",
+  "size": 976001
 }

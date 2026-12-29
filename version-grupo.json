@@ -1,9 +1,9 @@
 {
-  "name": "Alpha 0.91",
-  "version": "0.91.0",
-  "notes": "PixelFlow Alpha 0.91: Organizar Projeto saiu da tela do Flow (mapa aprovado: organizar e da PixelEase; Flow fica motion/layout). Codigo dormente guardado ate a Ease provar. Mantem atualizacao direta zip de painel e correcoes 0.90. Prova so no Premiere/After do Andre, PT e EN.",
+  "name": "Alpha 0.99",
+  "version": "0.99.0",
+  "notes": "PixelFlow Alpha 0.99: Pixel Scan novo no Revelation (referencia EasyEdit, comportamento recriado com codigo proprio) - After automatiza a pilha em camadas (precomp texto, mascara retangulo EasyEase, faixa Turbulent/Mosaic com Alpha Matte, duplicata +3 frames Minimax/CC Glass/Displacement Map/Colorama, Glow em camadas; original escondido, Remover restaura) e Premiere insere MOGRT proprio equivalente editavel em faixa acima (CC Glass so no After, dito na tela). Mantem frente/glow de pico 0.98, digitar sem travar, Animacao de Texto 36 + Motions 36 + Glass/Logo. Local, nao publicado; prova so no Premiere/After do Andre, PT e EN.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_GRUPO_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "d126b19c18463959e5bd6acf5c8ddbee990a03f35f2514dd24cc11763e2f3d79",
-  "size": 375152
+  "sha256": "e979f603465878d7aff20b01a5ead2c680a0ce607d3b7814fec41b86d3dc735f",
+  "size": 975995
 }
