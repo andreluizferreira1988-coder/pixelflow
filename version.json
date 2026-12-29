@@ -1,9 +1,9 @@
 {
-  "name": "Alpha 0.113",
-  "version": "0.113.0",
-  "notes": "PixelFlow Alpha 0.113: revisao geral pos-skills (Turbo 16, Loop, Ancora, Grid ate 16/em movimento ate 8, Animacao 58, Motions 55, Transicoes 20, Ferramentas 14, Revelation 29, Glass blur 35, conversor) + logo nova vetor; versao alinhada painel/host/manifesto, parcial nomeado sem sucesso falso. Prova no Premiere/After do Andre pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.113_painel.zip",
+  "name": "Alpha 0.114",
+  "version": "0.114.0",
+  "notes": "PixelFlow Alpha 0.114: Entra+Sai proporcional (18% da duracao, 0.12-0.45s) + estado persistente/onboarding v5 + selecionar so preview (aplicar so no botao) + Transicoes centradas no corte sem erro Geometry + Grid movimento suave + tooltip Turbo clamp + cor original em todos os presets (MOGRT regenerados sem verde) + Glass selecao/readback. Local, nao publicado; prova no Premiere/After do Andre pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.114_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "fe72ba8eb8180b4b0fe2e610fc7aa9094ae0f2a445ab56b70fd0c0d5ab78054e",
-  "size": 1272262
+  "sha256": "7a83b233a8690df4d8877470e1cee307de60bf9415eaaffa5d73d4d184cf03b9",
+  "size": 1277294
 }
