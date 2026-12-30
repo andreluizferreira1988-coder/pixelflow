@@ -1,9 +1,9 @@
 {
-  "name": "Alpha 0.118",
-  "version": "0.118.0",
-  "notes": "PixelFlow Alpha 0.118: preview sob demanda (cartao parado, anima so ativo/hover/palco; frame do host so no Stage), Logo desliga o original e entra rapido (1,2s), Revelation novo (CC Block Load Start Cleared desligado no After, Mosaic geometrico ate 200 no Premiere, sem wipe/fade apagando a arte), Animacao de Texto igual a previa (2,8s, mesmos pontos, After+Premiere+MOGRT), Desfazer ultima acao completo (so sai o que a acao criou, keyframes/expressao exatos, Ctrl+Z). Banner/Glass 0.117 e aba Textos preservados. Prova no Premiere/After do Andre pendente.",
-  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.118_painel.zip",
+  "name": "Alpha 0.119",
+  "version": "0.119.0",
+  "notes": "PixelFlow Alpha 0.119: Grid/Dividida no Premiere cria trilhas novas livres no topo quando as existentes estao ocupadas/travadas na agulha (empilhamento nao confirmado com 4 trilhas), em vez de desistir; resto da 0.118 preservado. Prova no Premiere/After do Andre pendente.",
+  "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_Alpha_0.119_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "2452f49009c3796d181810dafe104e893a6c96b3c0efe371d05e8b75ffa78750",
-  "size": 1293074
+  "sha256": "c2547312bf3f83f1efd17bea247c0de7f019230a32601920315cc21f0efba67b",
+  "size": 1293578
 }
