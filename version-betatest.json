@@ -1,9 +1,9 @@
 {
-  "name": "Alpha 0.116",
-  "version": "0.116.0",
-  "notes": "PixelFlow Alpha 0.116: atualizador contra limite do GitHub (429/403) — canal raw sem api.github.com, retry com backoff respeitando Retry-After, cache no-store/cache-bust, espelho jsDelivr e mensagem clara. Leitura real da composicao/sequencia da 0.115 preservada. Prova no Premiere/After do Andre pendente.",
+  "name": "Alpha 0.118",
+  "version": "0.118.0",
+  "notes": "PixelFlow Alpha 0.118: preview sob demanda (cartao parado, anima so ativo/hover/palco; frame do host so no Stage), Logo desliga o original e entra rapido (1,2s), Revelation novo (CC Block Load Start Cleared desligado no After, Mosaic geometrico ate 200 no Premiere, sem wipe/fade apagando a arte), Animacao de Texto igual a previa (2,8s, mesmos pontos, After+Premiere+MOGRT), Desfazer ultima acao completo (so sai o que a acao criou, keyframes/expressao exatos, Ctrl+Z). Banner/Glass 0.117 e aba Textos preservados. Prova no Premiere/After do Andre pendente.",
   "download": "https://raw.githubusercontent.com/andreluizferreira1988-coder/pixelflow/main/PixelFlow_BETATESTER_painel.zip",
   "page": "https://github.com/andreluizferreira1988-coder/pixelflow",
-  "sha256": "3a80ccdab528c01563da313436d230a8e0aae7815bd6a8dc7831f22989cd9042",
-  "size": 1282462
+  "sha256": "544ae553a0ffe0704a9599e0560733c729b89616d0a17acc9a106218aa8acecf",
+  "size": 1293088
 }
